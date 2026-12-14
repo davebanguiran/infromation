@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>AI Progres Houses — System Information &amp; Walkthrough</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,6 +27,7 @@
             </a>
 
             <nav class="nav-links" aria-label="Primary sections">
+                <a href="#demo">Video Demo</a>
                 <a href="#overview">Overview</a>
                 <a href="#walkthrough">How It Works</a>
                 <a href="#gallery">Screenshots</a>
@@ -54,7 +56,8 @@
                 </p>
 
                 <div class="hero-actions">
-                    <a href="#walkthrough" class="btn btn-primary"><i class="fa-solid fa-circle-play"></i> Explore System Walkthrough</a>
+                    <a href="#demo" class="btn btn-primary"><i class="fa-solid fa-video"></i> Watch Video Demo</a>
+                    <a href="#walkthrough" class="btn btn-outline"><i class="fa-solid fa-circle-play"></i> Explore Walkthrough</a>
                     <a href="https://ai-houses-building.netlify.app/system" target="_blank" rel="noopener noreferrer" class="btn btn-dark"><i class="fa-solid fa-rocket"></i> Open System</a>
                 </div>
 
@@ -97,11 +100,80 @@
         </div>
     </section>
 
-    <!-- ── 01 / DUAL WORKFLOW OVERVIEW ───────────────────────────── -->
+    <!-- ── 01 / VIDEO DEMO: HOW TO OPERATE ───────────────────────── -->
+    <section id="demo" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-index">01 / Watch System Demo</span>
+                <h2>See How to Operate the System Step by Step</h2>
+                <p>New to AI Progres Houses? Watch the full video walkthrough demonstrating how to audit location hazards, browse recommended AI houses, scan blueprints, customize builds, and export reports.</p>
+            </div>
+
+            <div class="demo-layout">
+                <div class="video-shell">
+                    <div class="video-topbar">
+                        <div class="video-dots">
+                            <span class="dot red"></span>
+                            <span class="dot amber"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="video-label"><i class="fa-solid fa-film"></i> AI-Powered Residential Housing Planning &amp; Estimation System Demo</span>
+                    </div>
+                    <div class="video-stage">
+                        <iframe id="systemDemoVideo" class="video-player" src="https://www.youtube.com/embed/yVk2csJc3tw?rel=0" title="AI-Powered Residential Housing Planning and Estimation System Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-caption-bar">
+                        <span><i class="fa-brands fa-youtube" style="color:#ef4444;"></i> Hosted on YouTube &bull; Click Play to watch the full operation demo</span>
+                        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                            <a href="https://youtu.be/yVk2csJc3tw" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.42rem 0.85rem;font-size:0.78rem;background:#1e293b;color:#f8fafc;border-color:#334155;">
+                                <i class="fa-brands fa-youtube" style="color:#ef4444;"></i> Watch on YouTube
+                            </a>
+                            <a href="https://ai-houses-building.netlify.app/system" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:0.42rem 0.85rem;font-size:0.78rem;">
+                                <i class="fa-solid fa-rocket"></i> Try Live System &rarr;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="demo-chapters">
+                    <div class="chapter-card">
+                        <span class="chapter-badge">1</span>
+                        <div>
+                            <strong>Site Selection &amp; Risk Audit</strong>
+                            <p>Pick your Province, City, and Barangay, then trigger <em>Audit Location Risks</em> to inspect Flood, Earthquake, and Soil ratings.</p>
+                        </div>
+                    </div>
+                    <div class="chapter-card">
+                        <span class="chapter-badge">2</span>
+                        <div>
+                            <strong>Recommended Houses &amp; Photo/Blueprint OCR</strong>
+                            <p>Select a recommended design or upload a house photo / blueprint to auto-adopt area and check safety protections.</p>
+                        </div>
+                    </div>
+                    <div class="chapter-card">
+                        <span class="chapter-badge">3</span>
+                        <div>
+                            <strong>Cost Breakdown &amp; Land Switch</strong>
+                            <p>Toggle <em>Estimation Land Switch</em>, tune workforce count, and inspect itemized material, labor, and area costs.</p>
+                        </div>
+                    </div>
+                    <div class="chapter-card">
+                        <span class="chapter-badge">4</span>
+                        <div>
+                            <strong>Custom Build &amp; Report Export</strong>
+                            <p>Arrange custom blueprint rooms, calibrate hardware rates, view the Gantt schedule, and export printable project reports.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── 02 / DUAL WORKFLOW OVERVIEW ───────────────────────────── -->
     <section id="overview" class="section section-alt">
         <div class="container">
             <div class="section-header">
-                <span class="section-index">01 / One System. Two Ways to Plan.</span>
+                <span class="section-index">02 / One System. Two Ways to Plan.</span>
                 <h2>Site-First Recommendation or Custom Floor Plan Creation</h2>
                 <p>Whether you already have a barangay lot and want AI-matched disaster-resilient designs, or want to drag and drop every room yourself, both workspaces share calibrated Philippine construction math.</p>
             </div>
@@ -171,7 +243,7 @@
     <section id="walkthrough" class="section">
         <div class="container">
             <div class="section-header">
-                <span class="section-index">02 / Inside the System</span>
+                <span class="section-index">03 / Inside the System</span>
                 <h2>How Every Module Works Together</h2>
                 <p>Select a module below to see real screens captured directly from the running AI Progres Houses application. Click any image to view it full screen.</p>
             </div>
@@ -382,7 +454,7 @@
     <section id="guide" class="section section-alt">
         <div class="container">
             <div class="section-header">
-                <span class="section-index">03 / Make Yourself at Home</span>
+                <span class="section-index">04 / Make Yourself at Home</span>
                 <h2>How to Use the System in Minutes</h2>
                 <p>Follow either workflow depending on whether you want a site-recommended house evaluation or a completely customized floor plan.</p>
             </div>
@@ -464,10 +536,11 @@
             </div>
 
             <div class="footer-links">
-                <a href="#overview">01 Overview</a>
-                <a href="#walkthrough">02 Walkthrough</a>
+                <a href="#demo">01 Demo</a>
+                <a href="#overview">02 Overview</a>
+                <a href="#walkthrough">03 Walkthrough</a>
                 <a href="#gallery">Screenshots</a>
-                <a href="#guide">03 Guide</a>
+                <a href="#guide">04 Guide</a>
                 <a href="https://ai-houses-building.netlify.app/system" target="_blank" rel="noopener noreferrer">Open System &rarr;</a>
             </div>
         </div>
