@@ -241,7 +241,7 @@
 
         if (window.location.protocol === 'file:' && stage) {
             stage.innerHTML = `
-                <a class="yt-file-fallback" href="https://youtu.be/yVk2csJc3tw" target="_blank" rel="noopener noreferrer">
+                <a class="yt-file-fallback" href="https://youtu.be/PHo2Yv4sn8U" target="_blank" rel="noopener noreferrer">
                     <img src="System%20image/Front%20page%20-1.png" alt="AI Progres Houses Demo Preview">
                     <span class="yt-fallback-overlay">
                         <span class="yt-play-circle"><i class="fa-solid fa-play"></i></span>
@@ -254,7 +254,7 @@
         }
 
         if (window.location.origin && window.location.origin !== 'null') {
-            frame.src = `https://www.youtube.com/embed/yVk2csJc3tw?rel=0&origin=${encodeURIComponent(window.location.origin)}`;
+            frame.src = `https://www.youtube.com/embed/PHo2Yv4sn8U?rel=0&origin=${encodeURIComponent(window.location.origin)}`;
         }
     }
 
