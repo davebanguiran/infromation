@@ -234,7 +234,32 @@
         });
     }
 
+    function initDemoPlayer() {
+        const frame = document.getElementById('systemDemoVideo');
+        if (!frame) return;
+        const stage = frame.parentElement;
+
+        if (window.location.protocol === 'file:' && stage) {
+            stage.innerHTML = `
+                <a class="yt-file-fallback" href="https://youtu.be/yVk2csJc3tw" target="_blank" rel="noopener noreferrer">
+                    <img src="System%20image/Front%20page%20-1.png" alt="AI Progres Houses Demo Preview">
+                    <span class="yt-fallback-overlay">
+                        <span class="yt-play-circle"><i class="fa-solid fa-play"></i></span>
+                        <strong style="color:white;font-family:var(--font-display);font-size:1.05rem;">Watch System Demo on YouTube</strong>
+                        <span style="color:#cbd5e1;font-size:0.8rem;max-width:420px;">Embedded YouTube players require HTTP/HTTPS (GitHub Pages or localhost). Click here to watch directly on YouTube.</span>
+                    </span>
+                </a>
+            `;
+            return;
+        }
+
+        if (window.location.origin && window.location.origin !== 'null') {
+            frame.src = `https://www.youtube.com/embed/yVk2csJc3tw?rel=0&origin=${encodeURIComponent(window.location.origin)}`;
+        }
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
+        initDemoPlayer();
         initWalkthroughTabs();
         initGalleryFilters();
         renderGallery();
