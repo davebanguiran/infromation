@@ -250,11 +250,6 @@
                     </span>
                 </a>
             `;
-            return;
-        }
-
-        if (window.location.origin && window.location.origin !== 'null') {
-            frame.src = `https://www.youtube.com/embed/PHo2Yv4sn8U?rel=0&origin=${encodeURIComponent(window.location.origin)}`;
         }
     }
 
