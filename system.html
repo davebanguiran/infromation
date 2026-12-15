@@ -59,7 +59,7 @@
                 document.documentElement.style.display = 'none';
                 var host = window.location.hostname || '';
                 var isLocal = (window.location.protocol === 'file:' || host === 'localhost' || host === '127.0.0.1');
-                if (isLocal) {
+                if (isLocal || host.endsWith('github.io')) {
                     window.location.replace('Information%20website%20for%20the%20AI-House/index.html?next=' + encodeURIComponent(window.location.href));
                 } else {
                     window.location.replace('https://davebanguiran.github.io/infromation/');
